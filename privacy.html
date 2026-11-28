@@ -23,7 +23,7 @@
 
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Country Manager &middot; Last updated 26 November 2026 &middot; Version 2026-11-26</p>
+  <p class="meta">Country Manager &middot; Last updated 28 November 2026 &middot; Version 2026-11-28</p>
 
   <p class="lede">This policy explains what the Country Manager app collects, why, who can see it,
   how long it is kept, and what you can ask us to do about it. Country Manager is used on farms in
@@ -52,7 +52,8 @@
         save an unlocked copy, which can be read with ordinary software
         (<a href="#collect">section 3.6</a>).</li>
       <li>Location is used only while the app is open on your screen. Where you go is never
-        recorded.</li>
+        tracked. A line you record while measuring, by walking or driving, is kept only if you
+        save it; the farm's staff then see it under your name.</li>
       <li>Notifications are your choice. If you allow them, your phone gets a short line when a
         notice goes up, a job is given to you, a to-do falls due, a planned service falls due, a
         machine has a fault, a fuel draw needs checking, a livestock treatment is still open, a
@@ -174,6 +175,8 @@
     <li>the fuel ledger, stock on hand, prices and costs</li>
     <li>suppliers and the names, phone numbers and email addresses of the people you deal with there</li>
     <li>to-do lists and notice board posts</li>
+    <li>measurements saved from the map: an area or a distance, its points, its name and notes,
+      the farm it lies on, and whether it was recorded by walking or driving</li>
   </ul>
   <p>Every record keeps the name of the person who made it, so the farm knows who recorded what.
   A fuel draw or a piece of field work can also name who drove or did the work, picked from the
@@ -278,6 +281,9 @@
   certificate of service) are made on the phone or computer as PDF files, spreadsheets or a zip,
   and go wherever they are sent. Those that hold pay or ID numbers say &ldquo;Confidential&rdquo;
   on them.</p>
+  <p>A measurement can be shared from the map: its figures as text, with no positions in it,
+  or an area as a KML file or a shapefile, which holds its corners. Either goes wherever you send
+  it.</p>
 
   <h3>3.7 What your phone or browser sends</h3>
   <p>To work at all, the services the app uses receive some technical information: your IP
@@ -373,12 +379,19 @@
   <h3>4.1 Location</h3>
   <ul>
     <li>The app uses your phone's precise location (GPS) only while the app is open on your
-      screen. It uses it for two things: to show where you are on the map, and to draw a field's
-      boundary while you walk it.</li>
+      screen. It uses it to show where you are on the map, to draw a field's boundary or a fence
+      while you walk it, and, when you measure, to put down points or record a line as you walk
+      or drive.</li>
     <li>It never uses your location in the background. It doesn't ask for background location.</li>
-    <li>Where you have been is not recorded or sent to us. The only positions saved are ones you
-      choose to keep as part of the farm's records, such as a field boundary or the position of a
-      water point.</li>
+    <li>The app does not track where you go. While you record a line to measure, it stays on
+      your phone, with the screen kept on; locking the phone pauses it. Nothing of it is kept
+      unless you choose Save. A saved measurement keeps its points, its name, the date and the name
+      of who made it, and becomes part of the farm's records: the holding's owner, directors,
+      managers and workers see it under that name, and a consultant or mechanic sees only their
+      own. It goes nowhere else unless you share it (<a href="#collect">section 3.6</a>). The GPS
+      readings themselves are not kept, only the points of the line made from them.</li>
+    <li>The other positions saved are ones you choose to keep as part of the farm's records,
+      such as a field boundary or the position of a water point.</li>
     <li>You can refuse location, or turn it off later in Android's settings. The rest of the app
       still works.</li>
   </ul>
@@ -479,7 +492,8 @@
             processor</td>
         </tr>
         <tr>
-          <td>Show where you are on the map, and draw a field's boundary as you walk it</td>
+          <td>Show where you are on the map, draw a field's boundary as you walk it, and
+            measure by walking or driving</td>
           <td>Your phone's location, used on the phone (<a href="#location">4.1</a>)</td>
           <td>Your consent, given in Android's permission prompt and taken back in its settings
             (GDPR 6(1)(a); POPIA 11(1)(a)). A position you save becomes part of the farm's
@@ -602,9 +616,9 @@
       <tbody>
         <tr><td>Director</td><td>Everything on the holding, including costs, prices, HR records and pay. Not the review notes about directors, which only the owner sees (section 3.4).</td></tr>
         <tr><td>Manager</td><td>Day-to-day records, including costs, prices and HR records, but never anybody's pay. Not the review notes about managers or directors (section 3.4).</td></tr>
-        <tr><td>Worker</td><td>Work records, stock, fuel, livestock and rainfall. Not costs or HR records, apart from the names of the current employees and, if the farm uses signing, their own time sheet.</td></tr>
-        <tr><td>Consultant</td><td>Only the fields they are assigned to, and only the kinds of records a director opens to them. Never costs or HR records.</td></tr>
-        <tr><td>Mechanic</td><td>Only the vehicles and equipment they are assigned to</td></tr>
+        <tr><td>Worker</td><td>Work records, stock, fuel, livestock, rainfall and saved measurements. Not costs or HR records, apart from the names of the current employees and, if the farm uses signing, their own time sheet.</td></tr>
+        <tr><td>Consultant</td><td>Only the fields they are assigned to, and only the kinds of records a director opens to them, and the measurements they saved themselves. Never costs or HR records.</td></tr>
+        <tr><td>Mechanic</td><td>Only the vehicles and equipment they are assigned to, and the measurements they saved themselves</td></tr>
       </tbody>
     </table>
   </div>
