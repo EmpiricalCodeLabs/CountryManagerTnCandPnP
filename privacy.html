@@ -731,6 +731,8 @@
             leaves behind: its profile, its membership of every holding, its phones' notification
             tokens, the record of which phone and computer it is in use on, its reports, its
             notes, the advice it had begun, its dashboards and its alert choices,
+            checks each night for an account's records left without a sign-in, and lists any it
+            finds by account and holding number only,
             takes holdings' automatic backups, locks and opens backups, checks time-sheet PINs,
             records signatures and the days a worker marks as not right, and shows a worker their
             own time sheet. It also keeps a short note of which records of a holding changed and
@@ -866,6 +868,8 @@
       record by its number and says when it changed, never what is in it. Each night a check
       keeps a list of the numbers of a holding's records, until the next night's check replaces
       it.</li>
+    <li><strong>The nightly list of records left without a sign-in:</strong> account and holding
+      numbers and counts only, kept 30 days in our server's logs.</li>
     <li><strong>Who opened a backup:</strong> 30 days, in our server's logs.</li>
     <li><strong>A holding nobody is paying for</strong> becomes read-only
       (<a href="terms.html#read-only">section 6.7 of the Terms and Conditions</a>). If it is still
